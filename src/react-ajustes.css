@@ -1,0 +1,3 @@
+/* Adaptaciones mínimas para React. estilos.css permanece intacto. */
+#root { width: 100%; }
+.correo-real [data-senal] { touch-action: manipulation; }

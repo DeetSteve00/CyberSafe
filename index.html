@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cyber App | Tegnovation</title>
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    // Vite no funciona al abrir index.html con file://.
+    if (location.protocol === 'file:') {
+      document.getElementById('root').innerHTML = '<main style="font:16px Arial,sans-serif;max-width:600px;margin:70px auto;padding:24px;color:#fff;background:#243b55;border-radius:14px"><h1>Abre Tegnovation con React</h1><p>Esta aplicación no se abre haciendo doble clic en index.html.</p><p>En la carpeta del proyecto, ejecuta <strong>INICIAR-REACT.bat</strong> o usa <code>npm install</code> y después <code>npm run dev</code> desde la terminal.</p><p>Abre la dirección <code>http://localhost:5173/</code> que aparezca en la terminal.</p></main>';
+    }
+  </script>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
